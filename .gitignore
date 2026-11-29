@@ -1,0 +1,42 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and package output
+build/
+dist/
+*.egg-info/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.ipynb_checkpoints/
+
+# Temporary output
+*.log
+*.tmp
+
+# Legacy NYC artifacts and redundant copies (India datasets stay included)
+taxi.csv
+taxi_fare_model.joblib
+rideBookings.csv
+rides_data-selected-columns.csv
