@@ -1,0 +1,39 @@
+{
+  "usable_rows": 137964,
+  "rows_by_city": {
+    "Delhi NCR": 93000,
+    "Bengaluru": 44964
+  },
+  "correlations": {
+    "distance_vs_fare": 0.002104341918975101,
+    "pickup_hour_vs_fare": -0.010120003599818583
+  },
+  "baseline_metrics": {
+    "overall": {
+      "test_rows": 27593,
+      "model_mae_inr": 273.9172709264621,
+      "training_mean_baseline_mae_inr": 276.1359361105173,
+      "training_median_baseline_mae_inr": 269.81114486035165
+    },
+    "by_city": {
+      "Bengaluru": {
+        "test_rows": 8993,
+        "model_mae_inr": 238.54846376516082,
+        "training_mean_baseline_mae_inr": 238.55604553222656,
+        "training_median_baseline_mae_inr": 238.548095703125
+      },
+      "Delhi NCR": {
+        "test_rows": 18600,
+        "model_mae_inr": 291.01789903407393,
+        "training_mean_baseline_mae_inr": 290.6835632324219,
+        "training_median_baseline_mae_inr": 278.4422607421875
+      }
+    }
+  },
+  "figures": [
+    "figure_02_fare_distribution.png",
+    "figure_03_distance_vs_fare.png",
+    "figure_04_mean_fare_by_hour.png",
+    "figure_07_model_vs_baselines.png"
+  ]
+}
